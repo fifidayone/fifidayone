@@ -1,39 +1,52 @@
-# Nantipat Klabklai (`fifidayone`)
+# Nantipat Klabklai (`@fifidayone`)
 
-**Full-Stack & Production Systems Engineer** based in Bangkok — focused on shipping lean web applications, rescuing broken AI-built codebases, and cutting cloud infrastructure overhead to near-zero.
+**Full-Stack & Systems Engineer** based in Bangkok, Thailand (`UTC+7`) · B.Sc. Computer Science, KMITL.
 
----
+I build fast, maintainable production web systems, rescue fragile AI-generated prototypes into deployable software, and engineer lean cloud infrastructure that keeps monthly bills predictable.
 
-### What I Do
-
-- **AI / Vibe-Code Rescue & Production Hardening** — Root-cause debugging, refactoring, and security hardening for apps built with Cursor, Lovable, Bolt, v0, or Gemini (Auth, Database, APIs, deployment).
-- **Cost-Optimized Production Infrastructure** — Designing lean single-server (`One-Service`) & serverless architectures on **Cloudflare (Workers / Pages / D1)** and **AWS (EC2 / RDS / S3 / SSM)** with Nginx, automated GitHub Actions CI/CD, and clear operational runbooks.
-- **Custom Full-Stack Web Apps & Cloud POS** — Internal dashboards, retail/wholesale e-commerce, and lightweight serverless POS systems built with **Next.js, React, SvelteKit, TypeScript, Node.js, and Medusa v2**.
+[Website (EN)](https://nantipat.com) · [เว็บไซต์ (TH)](https://nantipat.com/th) · [AI-App Rescue](https://nantipat.com/rescue) · [Email](mailto:contact@nantipat.com) · [Fastwork TH (LIVE)](https://fastwork.co/user/nantipatdev) · [Fastwork Global (2027)](https://fastwork.com/user/nantipat)
 
 ---
 
-### Selected Proof of Work
+## Open Source
 
-**Open Source**
-- [`aileron-protocol`](https://github.com/fifidayone/aileron-protocol) — Deterministic system harness enforcing codebase-first execution, strict token economics, and bounded debugging for AI coding agents.
-- [`pi-clinepass`](https://github.com/fifidayone/pi-clinepass) — Published TypeScript npm package for live dollar-based cost tracking and plan cap telemetry.
-- [`svelte-edge`](https://github.com/fifidayone/svelte-edge) — Monthly-maintained Svelte 5 & SvelteKit 3 architectural guidance for AI agents.
-
-**Production Architecture (Private / NDA)**
-- **Retail & Wholesale E-Commerce Platform:** Isolated monorepo (`Medusa v2` + `Next.js 16` / `React 19`), custom backend modules, Auth OTP gate, 1,500-SKU CSV importer, tiered wholesale pricing, Playwright E2E, and cost-optimized AWS 2+1 (`EC2 + RDS + S3/SSM` CI/CD + Nginx + Thai ops runbook).
-- **Serverless Edge Web POS:** Rebuilt an unstable AI prototype into a clean serverless web POS on `Cloudflare Workers + D1` running at near-zero monthly hosting cost.
+| Repository | Stars | What it does |
+| :--- | :---: | :--- |
+| [`aileron-protocol`](https://github.com/fifidayone/aileron-protocol) | **41★** | Deterministic system harness and ruleset for keeping AI coding agents disciplined on real repositories |
+| [`pi-clinepass`](https://github.com/fifidayone/pi-clinepass) | **5★** | Published TypeScript npm package for live dollar-based cost & cap telemetry |
+| [`svelte-edge`](https://github.com/fifidayone/svelte-edge) | **3★** | Monthly-maintained Svelte 5 & SvelteKit 3 architectural guidance for engineers and AI coding agents |
 
 ---
 
-### Core Stack
+## Selected Production Systems
 
-`TypeScript` · `Next.js` · `React` · `Svelte 5 / SvelteKit` · `Node.js` · `Medusa v2` · `PostgreSQL` · `Redis` · `Cloudflare Workers / D1` · `AWS (EC2 / RDS / S3 / SSM)` · `Nginx` · `Docker` · `GitHub Actions CI/CD` · `Playwright`
+### [Sapwongnoi24 — Retail & Wholesale E-Commerce](https://nantipat.com/work/sapwongnoi24)
+- **Architecture:** Isolated monorepo running Medusa v2.22.7 (`workerMode: shared`, Node 24.22.3) + custom standalone Next.js 16.4.6 / React 19.3 storefront.
+- **Data:** AWS RDS PostgreSQL 18 (`db.t4g.micro`, 20 GB gp3, UTF8/C.UTF-8, `pg_trgm`) + native Redis 8 (192mb, AOF persistence across 4 Medusa modules).
+- **Edge & Ops:** EC2 `t3.small` + CloudFront + Nginx 1.28.3 (fail-closed `X-Origin-Verify` + bcrypt `auth_basic`), Zero-SSH AWS SSM, and GitHub Actions -> S3 tarball releases with SHA-256 verification and atomic rollback.
+- **Core Workflows:** 1,500-SKU UTF-8 BOM CSV importer (formula-injection guard), 3-tier wholesale pricing, Phone + Redis Lua OTP auth, 3-zone 77-province Thai shipping, idempotent QR payment webhooks (`processPaymentWorkflow`), and NBTC-compliant order SMS.
+- **Verified Cloud Cost:** `~$33.62/mo` (`~฿1,126/mo` on 1-yr SP/RI, AWS Bangkok `ap-southeast-7`).
+
+### Serverless Edge Web POS
+- Rescued an unstable AI-generated POS prototype and rebuilt it cleanly on **Cloudflare Workers + D1 SQLite**.
+- Barcode & wholesale tiered pricing, real-time stock deduction, cash/PromptPay QR checkout, and 80mm thermal receipt printing.
+- Runs on the business owner's Cloudflare account with near-zero monthly hosting cost.
 
 ---
 
-### Hire / Contact
+## Core Stack
 
-Available for **AI / Vibe-Code Rescue**, **Production Deployment & CI/CD**, and **Fixed-Scope Web Apps** (Thai & English).
+- **Web & App:** TypeScript, Next.js, React, Svelte 5 / SvelteKit, Node.js, Tailwind CSS, Medusa v2
+- **Data:** PostgreSQL 18, Redis 8, Cloudflare D1 / SQLite
+- **Edge & Ops:** Cloudflare Workers/Pages, AWS (EC2, RDS, S3, CloudFront, SSM), Nginx, GitHub Actions CI/CD
 
-- **Hire via Fastwork (Escrow Protected):** [fastwork.com/user/jgxiax](https://fastwork.com/user/jgxiax)
-- **Email:** fifidayone@gmail.com
+---
+
+## Work With Me
+
+Available for contract engineering, AI-built app rescue, custom back-office/POS web apps, and cost-controlled production deployments.
+
+- **Direct Inquiry:** [nantipat.com](https://nantipat.com) ([ภาษาไทย](https://nantipat.com/th))
+- **Email:** `contact@nantipat.com`
+- **Fastwork Thailand (Escrow — LIVE):** [fastwork.co/user/nantipatdev](https://fastwork.co/user/nantipatdev)
+- **Fastwork Global (Opening early 2027):** [fastwork.com/user/nantipat](https://fastwork.com/user/nantipat)
