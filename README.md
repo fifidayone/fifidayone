@@ -4,7 +4,7 @@ Full-Stack & Systems Engineer in Bangkok (UTC+7). B.Sc. Computer Science, KMITL.
 
 I build web applications, fix and harden codebases generated with AI tools, and set up low-cost cloud infrastructure on Cloudflare and AWS.
 
-[nantipat.com](https://nantipat.com) · [ภาษาไทย](https://nantipat.com/th) · [contact@nantipat.com](mailto:contact@nantipat.com) · [LinkedIn](https://www.linkedin.com/in/nantipat) · [Fastwork](https://fastwork.co/user/nantipatdev)
+[nantipat.com](https://nantipat.com) · [ภาษาไทย](https://nantipat.com/th) · [contact@nantipat.com](mailto:contact@nantipat.com) · [LinkedIn](https://www.linkedin.com/in/nantipat) · [Fastwork TH](https://fastwork.co/user/nantipatdev)
 
 ## Open Source
 
@@ -38,4 +38,5 @@ Available for contract engineering, codebase debugging, web applications, and cl
 
 - Website: [nantipat.com](https://nantipat.com) ([TH](https://nantipat.com/th))
 - Email: `contact@nantipat.com`
-- Fastwork (Escrow): [fastwork.co/user/nantipatdev](https://fastwork.co/user/nantipatdev)
+- Fastwork Thailand (Escrow): [fastwork.co/user/nantipatdev](https://fastwork.co/user/nantipatdev)
+- Fastwork Global: [fastwork.com/user/nantipat](https://fastwork.com/user/nantipat)
